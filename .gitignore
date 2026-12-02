@@ -1,0 +1,16 @@
+
+
+# ── 🔒 个人隐私页面：禁止上传到公开仓库（2026-09-16 用户要求）──
+# 需要上传时必须先经用户明确同意，并用 git add -f 强制添加
+career/
+menwear/
+portal.html
+personal/
+private/
+interview-prep/
+*job_tracking*
+*interview-*
+*简历*
+*面试*
+*求职*
+data/portal.json
